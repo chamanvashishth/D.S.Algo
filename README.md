@@ -6,6 +6,7 @@ A personal, day-by-day record of my Data Structures and Algorithms practice in C
 
 | Day | Problem | Pattern | Time | Extra Space |
 | --- | --- | --- | --- | --- |
+| [Day 51](Day-51/FirstUniqueCharacterInAString.py) | [#387 — First Unique Character in a String](https://leetcode.com/problems/first-unique-character-in-a-string/) | Hash Map + Frequency Counting | O(n) | O(1) |
 | [Day 50](Day-50/RemoveKDigits.py) | [#402 — Remove K Digits](https://leetcode.com/problems/remove-k-digits/) | Greedy + Monotonic Stack | O(n) | O(n) |
 | [Day 49](Day-49/SimplifyPath.py) | [#71 — Simplify Path](https://leetcode.com/problems/simplify-path/) | Stack + String Manipulation | O(n) | O(n) |
 | [Day 48](Day-48/RemoveAllAdjacentDuplicatesInStringII.py) | [#1209 — Remove All Adjacent Duplicates in String II](https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string-ii/) | Stack + Character Counts | O(n) | O(n) |
@@ -65,7 +66,7 @@ A personal, day-by-day record of my Data Structures and Algorithms practice in C
 
 ## Progress
 
-**56 problems solved**
+**57 problems solved**
 
 I’m keeping this repository as a practical learning log: one problem at a time, with solutions that are easy to revisit and understand. I’ll continue adding new problems as I work through DSA patterns and improve my problem-solving skills.
 
