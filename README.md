@@ -6,6 +6,7 @@ A personal, day-by-day record of my Data Structures and Algorithms practice in C
 
 | Day | Problem | Pattern | Time | Extra Space |
 | --- | --- | --- | --- | --- |
+| [Day 54](Day-54/RansomNote.py) | [#383 — Ransom Note](https://leetcode.com/problems/ransom-note/) | Hash Map + Frequency Counting | O(n + m) | O(1) |
 | [Day 53](Day-53/LongestPalindrome.py) | [#409 — Longest Palindrome](https://leetcode.com/problems/longest-palindrome/) | Hash Map + Frequency Counting | O(n) | O(1) |
 | [Day 52](Day-52/MaximumNumberOfBalloons.py) | [#1189 — Maximum Number of Balloons](https://leetcode.com/problems/maximum-number-of-balloons/) | Hash Map + Frequency Counting | O(n) | O(1) |
 | [Day 51](Day-51/FirstUniqueCharacterInAString.py) | [#387 — First Unique Character in a String](https://leetcode.com/problems/first-unique-character-in-a-string/) | Hash Map + Frequency Counting | O(n) | O(1) |
@@ -68,7 +69,7 @@ A personal, day-by-day record of my Data Structures and Algorithms practice in C
 
 ## Progress
 
-**59 problems solved**
+**60 problems solved**
 
 I’m keeping this repository as a practical learning log: one problem at a time, with solutions that are easy to revisit and understand. I’ll continue adding new problems as I work through DSA patterns and improve my problem-solving skills.
 
