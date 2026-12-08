@@ -6,6 +6,7 @@ A personal, day-by-day record of my Data Structures and Algorithms practice in C
 
 | Day | Problem | Pattern | Time | Extra Space |
 | --- | --- | --- | --- | --- |
+| [Day 59](Day-59/SearchInRotatedSortedArray.py) | [#33 — Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array/) | Modified Binary Search | O(log n) | O(1) |
 | [Day 58](Day-58/FindMinimumInRotatedSortedArray.py) | [#153 — Find Minimum in Rotated Sorted Array](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/) | Modified Binary Search | O(log n) | O(1) |
 | [Day 57](Day-57/FindPeakElement.py) | [#162 — Find Peak Element](https://leetcode.com/problems/find-peak-element/) | Modified Binary Search | O(log n) | O(1) |
 | [Day 56](Day-56/PeakIndexInMountainArray.py) | [#852 — Peak Index in a Mountain Array](https://leetcode.com/problems/peak-index-in-a-mountain-array/) | Modified Binary Search | O(log n) | O(1) |
@@ -74,7 +75,7 @@ A personal, day-by-day record of my Data Structures and Algorithms practice in C
 
 ## Progress
 
-**65 problems solved**
+**66 problems solved**
 
 I’m keeping this repository as a practical learning log: one problem at a time, with solutions that are easy to revisit and understand. I’ll continue adding new problems as I work through DSA patterns and improve my problem-solving skills.
 
