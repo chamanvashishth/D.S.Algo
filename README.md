@@ -6,6 +6,7 @@ A personal, day-by-day record of my Data Structures and Algorithms practice in C
 
 | Day | Problem | Pattern | Time | Extra Space |
 | --- | --- | --- | --- | --- |
+| [Day 61](Day-61/MinimumNumberOfDaysToMakeMBouquets.py) | [#1482 — Minimum Number of Days to Make m Bouquets](https://leetcode.com/problems/minimum-number-of-days-to-make-m-bouquets/) | Binary Search + Greedy | O(n log(D + 1)) | O(1) |
 | [Day 60](Day-60/KokoEatingBananas.py) | [#875 — Koko Eating Bananas](https://leetcode.com/problems/koko-eating-bananas/) | Binary Search on Answer | O(n log M) | O(1) |
 | [Day 59](Day-59/SearchInRotatedSortedArray.py) | [#33 — Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array/) | Modified Binary Search | O(log n) | O(1) |
 | [Day 58](Day-58/FindMinimumInRotatedSortedArray.py) | [#153 — Find Minimum in Rotated Sorted Array](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/) | Modified Binary Search | O(log n) | O(1) |
@@ -76,7 +77,7 @@ A personal, day-by-day record of my Data Structures and Algorithms practice in C
 
 ## Progress
 
-**67 problems solved**
+**68 problems solved**
 
 I’m keeping this repository as a practical learning log: one problem at a time, with solutions that are easy to revisit and understand. I’ll continue adding new problems as I work through DSA patterns and improve my problem-solving skills.
 
