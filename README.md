@@ -6,6 +6,7 @@ A personal, day-by-day record of my Data Structures and Algorithms practice in C
 
 | Day | Problem | Pattern | Time | Extra Space |
 | --- | --- | --- | --- | --- |
+| [Day 65](Day-65/SplitArrayLargestSum.py) | [#410 — Split Array Largest Sum](https://leetcode.com/problems/split-array-largest-sum/) | Binary Search + Greedy | O(n(1 + log(S + 1))) | O(1) |
 | [Day 64](Day-64/CapacityToShipPackagesWithinDDays.py) | [#1011 — Capacity To Ship Packages Within D Days](https://leetcode.com/problems/capacity-to-ship-packages-within-d-days/) | Binary Search + Greedy | O(n log(S + 1)) | O(1) |
 | [Day 63](Day-63/MaximumCandiesAllocatedToKChildren.py) | [#2226 — Maximum Candies Allocated to K Children](https://leetcode.com/problems/maximum-candies-allocated-to-k-children/) | Binary Search on Answer | O(n log(M + 1)) | O(1) |
 | [Day 62](Day-62/HIndexII.py) | [#275 — H-Index II](https://leetcode.com/problems/h-index-ii/) | Binary Search | O(log n) | O(1) |
@@ -80,7 +81,7 @@ A personal, day-by-day record of my Data Structures and Algorithms practice in C
 
 ## Progress
 
-**71 problems solved**
+**72 problems solved**
 
 I’m keeping this repository as a practical learning log: one problem at a time, with solutions that are easy to revisit and understand. I’ll continue adding new problems as I work through DSA patterns and improve my problem-solving skills.
 
