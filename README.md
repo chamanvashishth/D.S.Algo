@@ -6,6 +6,7 @@ A personal, day-by-day record of my Data Structures and Algorithms practice in C
 
 | Day | Problem | Pattern | Time | Extra Space |
 | --- | --- | --- | --- | --- |
+| [Day 68](Day-68/KthSmallestElementInASortedMatrix.py) | [#378 — Kth Smallest Element in a Sorted Matrix](https://leetcode.com/problems/kth-smallest-element-in-a-sorted-matrix/) | Binary Search + Staircase Search | O(n log(R + 1)) | O(1) |
 | [Day 67](Day-67/SearchA2DMatrixII.py) | [#240 — Search a 2D Matrix II](https://leetcode.com/problems/search-a-2d-matrix-ii/) | Staircase Search | O(m + n) | O(1) |
 | [Day 66](Day-66/SearchA2DMatrix.py) | [#74 — Search a 2D Matrix](https://leetcode.com/problems/search-a-2d-matrix/) | Binary Search | O(log(m × n)) | O(1) |
 | [Day 65](Day-65/SplitArrayLargestSum.py) | [#410 — Split Array Largest Sum](https://leetcode.com/problems/split-array-largest-sum/) | Binary Search + Greedy | O(n(1 + log(S + 1))) | O(1) |
@@ -83,7 +84,7 @@ A personal, day-by-day record of my Data Structures and Algorithms practice in C
 
 ## Progress
 
-**74 problems solved**
+**75 problems solved**
 
 I’m keeping this repository as a practical learning log: one problem at a time, with solutions that are easy to revisit and understand. I’ll continue adding new problems as I work through DSA patterns and improve my problem-solving skills.
 
