@@ -6,6 +6,7 @@ A personal, day-by-day record of my Data Structures and Algorithms practice in C
 
 | Day | Problem | Pattern | Time | Extra Space |
 | --- | --- | --- | --- | --- |
+| [Day 72](Day-72/TopKFrequentWords.py) | [#692 — Top K Frequent Words](https://leetcode.com/problems/top-k-frequent-words/) | Hash Map + Heap | O(n + u log(k + 1)) | O(u + k) |
 | [Day 71](Day-71/TopKFrequentElements.py) | [#347 — Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) | Hash Map + Bucket Sort | O(n) | O(n) |
 | [Day 70](Day-70/KthLargestElementInAnArray.py) | [#215 — Kth Largest Element in an Array](https://leetcode.com/problems/kth-largest-element-in-an-array/) | Min Heap | O(n log(k + 1)) | O(k) |
 | [Day 69](Day-69/KthSmallestNumberInMultiplicationTable.py) | [#668 — Kth Smallest Number in Multiplication Table](https://leetcode.com/problems/kth-smallest-number-in-multiplication-table/) | Binary Search + Mathematical Counting | O(min(m,n) log(mn + 1)) | O(1) |
@@ -87,7 +88,7 @@ A personal, day-by-day record of my Data Structures and Algorithms practice in C
 
 ## Progress
 
-**78 problems solved**
+**79 problems solved**
 
 I’m keeping this repository as a practical learning log: one problem at a time, with solutions that are easy to revisit and understand. I’ll continue adding new problems as I work through DSA patterns and improve my problem-solving skills.
 
