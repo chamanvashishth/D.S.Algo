@@ -6,7 +6,7 @@ A personal, day-by-day record of my Data Structures and Algorithms practice in C
 
 | Day | Problem | Pattern | Time | Extra Space |
 | --- | --- | --- | --- | --- |
-| [Day 78](Day-78/ReorganizeString.py) | [#767 — Reorganize String](https://leetcode.com/problems/reorganize-string/) | Greedy + Max Heap | O(n log k) | O(k) |\n| [Day 77](Day-77/TaskScheduler.py) | [#621 — Task Scheduler](https://leetcode.com/problems/task-scheduler/) | Greedy + Frequency Counting | O(n + 26) | O(26) |
+| [Day 79](Day-79/MinimumNumberOfRefuelingStops.py) | [#871 — Minimum Number of Refueling Stops](https://leetcode.com/problems/minimum-number-of-refueling-stops/) | Greedy + Max Heap | O(n log n) | O(n) |\n| [Day 78](Day-78/ReorganizeString.py) | [#767 — Reorganize String](https://leetcode.com/problems/reorganize-string/) | Greedy + Max Heap | O(n log k) | O(k) |\n| [Day 77](Day-77/TaskScheduler.py) | [#621 — Task Scheduler](https://leetcode.com/problems/task-scheduler/) | Greedy + Frequency Counting | O(n + 26) | O(26) |
 | [Day 76](Day-76/LastStoneWeight.py) | [#1046 — Last Stone Weight](https://leetcode.com/problems/last-stone-weight/) | Max Heap | O(n log n) | O(n) |
 | [Day 75](Day-75/TheKWeakestRowsInAMatrix.py) | [#1337 — The K Weakest Rows in a Matrix](https://leetcode.com/problems/the-k-weakest-rows-in-a-matrix/) | Binary Search + Sorting | O(m log n + m log m) | O(m) |
 | [Day 74](Day-74/FindKClosestElements.py) | [#658 — Find K Closest Elements](https://leetcode.com/problems/find-k-closest-elements/) | Binary Search on Window | O(log(n - k + 1)) | O(1) |
@@ -93,7 +93,7 @@ A personal, day-by-day record of my Data Structures and Algorithms practice in C
 
 ## Progress
 
-**85 problems solved**
+**86 problems solved**
 
 I’m keeping this repository as a practical learning log: one problem at a time, with solutions that are easy to revisit and understand. I’ll continue adding new problems as I work through DSA patterns and improve my problem-solving skills.
 
