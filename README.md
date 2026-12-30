@@ -6,6 +6,7 @@ A personal, day-by-day record of my Data Structures and Algorithms practice in C
 
 | Day | Problem | Pattern | Time | Extra Space |
 | --- | --- | --- | --- | --- |
+| [Day 81](Day-81/CourseScheduleIII.py) | [#630 — Course Schedule III](https://leetcode.com/problems/course-schedule-iii/) | Greedy + Sorting + Max Heap | O(n log n) | O(n) |
 | [Day 80](Day-80/IPO.py) | [#502 — IPO](https://leetcode.com/problems/ipo/) | Greedy + Sorting + Max Heap | O(n log n + k log n) | O(n) |
 | [Day 79](Day-79/MinimumNumberOfRefuelingStops.py) | [#871 — Minimum Number of Refueling Stops](https://leetcode.com/problems/minimum-number-of-refueling-stops/) | Greedy + Max Heap | O(n log n) | O(n) |\n| [Day 78](Day-78/ReorganizeString.py) | [#767 — Reorganize String](https://leetcode.com/problems/reorganize-string/) | Greedy + Max Heap | O(n log k) | O(k) |\n| [Day 77](Day-77/TaskScheduler.py) | [#621 — Task Scheduler](https://leetcode.com/problems/task-scheduler/) | Greedy + Frequency Counting | O(n + 26) | O(26) |
 | [Day 76](Day-76/LastStoneWeight.py) | [#1046 — Last Stone Weight](https://leetcode.com/problems/last-stone-weight/) | Max Heap | O(n log n) | O(n) |
@@ -94,7 +95,7 @@ A personal, day-by-day record of my Data Structures and Algorithms practice in C
 
 ## Progress
 
-**87 problems solved**
+**88 problems solved**
 
 I’m keeping this repository as a practical learning log: one problem at a time, with solutions that are easy to revisit and understand. I’ll continue adding new problems as I work through DSA patterns and improve my problem-solving skills.
 
