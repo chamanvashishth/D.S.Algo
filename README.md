@@ -6,6 +6,7 @@ A personal, day-by-day record of my Data Structures and Algorithms practice in C
 
 | Day | Problem | Pattern | Time | Extra Space |
 | --- | --- | --- | --- | --- |
+| [Day 82](Day-82/FindMedianFromDataStream.py) | [#295 — Find Median from Data Stream](https://leetcode.com/problems/find-median-from-data-stream/) | Two Heaps (Max Heap + Min Heap) | O(log n) add, O(1) median | O(n) |
 | [Day 81](Day-81/CourseScheduleIII.py) | [#630 — Course Schedule III](https://leetcode.com/problems/course-schedule-iii/) | Greedy + Sorting + Max Heap | O(n log n) | O(n) |
 | [Day 80](Day-80/IPO.py) | [#502 — IPO](https://leetcode.com/problems/ipo/) | Greedy + Sorting + Max Heap | O(n log n + k log n) | O(n) |
 | [Day 79](Day-79/MinimumNumberOfRefuelingStops.py) | [#871 — Minimum Number of Refueling Stops](https://leetcode.com/problems/minimum-number-of-refueling-stops/) | Greedy + Max Heap | O(n log n) | O(n) |\n| [Day 78](Day-78/ReorganizeString.py) | [#767 — Reorganize String](https://leetcode.com/problems/reorganize-string/) | Greedy + Max Heap | O(n log k) | O(k) |\n| [Day 77](Day-77/TaskScheduler.py) | [#621 — Task Scheduler](https://leetcode.com/problems/task-scheduler/) | Greedy + Frequency Counting | O(n + 26) | O(26) |
@@ -95,7 +96,7 @@ A personal, day-by-day record of my Data Structures and Algorithms practice in C
 
 ## Progress
 
-**88 problems solved**
+**89 problems solved**
 
 I’m keeping this repository as a practical learning log: one problem at a time, with solutions that are easy to revisit and understand. I’ll continue adding new problems as I work through DSA patterns and improve my problem-solving skills.
 
